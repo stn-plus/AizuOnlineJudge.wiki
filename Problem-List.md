@@ -13,5 +13,7 @@
   円同士の交点は必ず円が 2 つ以上重なっているポイントのため、これを全て網羅し他に円が重なって
   いるかを判定、カウントする。方針 1 と違って厳密だが、2 円の交点の座標を得るのがやや複雑。
 
+  http://geom.web.fc2.com/geometry/circle-circle-intersection.html
+
 [VolumeX-XXXX Problem template](about:blank)
 --------------------------------------------
